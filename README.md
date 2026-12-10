@@ -1,5 +1,4 @@
 CAR PLATE AI — LICENSE PLATE DETECTION & RECOGNITION SYSTEM
-
 =========================================================
 
 
@@ -11,7 +10,6 @@ A computer vision and AI pipeline for detecting vehicle license plates and recog
 
 
 KEY FEATURES
-
 ------------
 
 - Two-Stage Detection & OCR Pipeline:
@@ -31,7 +29,6 @@ KEY FEATURES
 
 
 PROJECT STRUCTURE
-
 -----------------
 
 - car_plateAI/
@@ -69,7 +66,6 @@ PROJECT STRUCTURE
 
 
 GETTING STARTED
-
 ---------------
 
 1. Prerequisites:
@@ -93,7 +89,6 @@ GETTING STARTED
 
 
 NOTES
-
 -----
 
 - Built as an Artificial Intelligence & Computer Vision project.
